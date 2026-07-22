@@ -54,7 +54,7 @@ export default function Loading({ duration = 3000 }: LoadingProps) {
   return (
     <div
       className={`fixed inset-0 flex items-center justify-center bg-[#f5f5f5] dark:bg-[#181818] text-[#333] dark:text-[#f5f5f5] 
-    ${visible ? "opacity-100 z-[9999]" : "opacity-0 z-[-9999]"} transition-all duration-1000
+    ${visible ? "opacity-100 z-9999" : "opacity-0 z-[-9999]"} transition-all duration-1000
     `}
     >
       <span

@@ -3,51 +3,45 @@ import SocialGithub from "../pages/icons/Github";
 import TwitterX from "../pages/icons/Twitterx";
 import Linkedin from "../pages/icons/Linkedin";
 import Medium from "../pages/icons/Medium";
-import Itch from "../pages/icons/Itch";
+import Facebook from "../pages/icons/Facebook";
 
 const SOCIALS = [
   {
     icon: "email",
     label: "Email",
-    handle: "triordeep@gmail.com",
-    href: "mailto:triordeep@gmail.com",
+    handle: "sameer@hashtagweb.com.np",
+    href: "mailto:sameer@hashtagweb.com.np",
     cursor: "email",
   },
   {
     icon: "github",
     label: "GitHub",
-    handle: "@onewritescode",
-    href: "https://github.com/onewritescode",
+    handle: "@sameer292",
+    href: "https://github.com/Sameer292",
     cursor: "github",
   },
   {
     icon: "linkedin",
     label: "LinkedIn",
-    handle: "/in/deepaksingh",
-    href: "https://www.linkedin.com/in/deepak-singh-27a17a321/",
+    handle: "/in/strangesam",
+    href: "https://www.linkedin.com/in/strangesam/",
     cursor: "linkedin",
   },
   {
     icon: "x",
     label: "X (Twitter)",
-    handle: "@triordeep",
-    href: "https://x.com/triordeep",
+    handle: "@itsstrange_sam",
+    href: "https://x.com/itsstrange_sam",
     cursor: "twitter / x",
   },
   {
-    icon: "medium",
-    label: "Medium",
-    handle: "@triordeep",
-    href: "https://medium.com/@triordeep",
-    cursor: "medium",
-  }, {
-    icon: "Itch",
-    label: "Itch",
-    handle: "@d33pak",
-    href: "https://d33pak.itch.io",
-    cursor: "itch.io",
-  },
-  
+    icon: "facebook",
+    label: "Facebook",
+    handle: "@sameer8848",
+    href: "https://www.facebook.com/sameer8848",
+    cursor: "facebook",
+  }
+
 ];
 
 
@@ -80,7 +74,7 @@ function SocialIconBox({ name }: { name: string }) {
   if (name === "linkedin") return <Linkedin className={cls} />;
   if (name === "x") return <TwitterX className={cls} />;
   if (name === "medium") return <Medium className={cls} />;
-  if (name === "Itch") return <Itch className={cls} />;
+  if (name === "facebook") return <Facebook className={cls} />;
   return (
     <svg
       className={cls}

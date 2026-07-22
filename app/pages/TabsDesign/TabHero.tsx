@@ -84,29 +84,20 @@ const NAV_ITEMS: { label: string; corner: NavCorner }[] = [
 const SOCIAL_ICONS = [
   {
     icon: <Twitterx className="w-4 h-4 text-black dark:text-white" />,
-    link: "https://x.com/triordeep",
+    link: "https://x.com/itsstrange_sam",
     name: "twitter / x",
   },
   {
     icon: <SocialGithub className="w-4 h-4 text-black dark:text-white" />,
-    link: "https://github.com/onewritescode",
+    link: "https://github.com/sameer292",
     name: "github",
   },
   {
     icon: <Linkedin className="w-4 h-4 text-black dark:text-white/60" />,
-    link: "https://www.linkedin.com/in/deepak-singh-27a17a321/",
+    link: "https://www.linkedin.com/in/strangesam/",
     name: "linkedin",
   },
-  {
-    icon: <Medium className="w-4 h-4 text-black dark:text-white/60" />,
-    link: "https://medium.com/@triordeep",
-    name: "medium",
-  },
-  {
-    icon: <Itch className="w-4 h-4 text-black dark:text-white" />,
-    link: "https://d33pak.itch.io",
-    name: "itch.io",
-  },
+
 ];
 
 export default function TabHero() {
@@ -217,7 +208,7 @@ export default function TabHero() {
               className="w-full text-[12px] uppercase tracking-[0.2em] text-black/80 dark:text-white/80 border-b border-black/60 dark:border-white/60 text-right"
               style={{ fontFamily: "var(--font-poppins)" }}
             >
-              <h6>BUILT BY DEEPAK &lt;3</h6>
+              <h6>Sameer &lt;3</h6>
             </div>
             <div className="flex gap-2 py-2 ">
               <Socials />

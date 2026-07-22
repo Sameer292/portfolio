@@ -207,14 +207,14 @@ export default function Hero() {
         <div className="absolute w-full h-screen flex items-center justify-center md:px-4 xl:px-10 py-5">
           <div
             ref={stageRef}
-            className="absolute w-[90vw] max-w-[2200px] h-[80%]"
+            className="absolute w-[90vw] max-w-550 h-[80%]"
             style={{
               transform: `scale(${scale})`,
               transformOrigin: "center center",
             }}
           >
             {/* ---- Ring + photo cluster (centered in content box) ---- */}
-            <div className="absolute left-1/2 top-1/2 aspect-square md:w-[500px] lg:w-[550px] xl:w-[600px] 2xl:w-[600px] -translate-x-1/2 -translate-y-1/2 uppercase">
+            <div className="absolute left-1/2 top-1/2 aspect-square md:w-125 lg:w-137.5 xl:w-150 2xl:w-150 -translate-x-1/2 -translate-y-1/2 uppercase">
               <svg
                 viewBox="0 0 700 700"
                 className="absolute inset-0 h-full w-full animate-spin overflow-visible"
@@ -286,7 +286,7 @@ export default function Hero() {
               className="w-full text-[12px] uppercase tracking-[0.2em] text-black/80 dark:text-white/80 border-b border-black/60 dark:border-white/60 text-right"
               style={{ fontFamily: "var(--font-poppins)" }}
             >
-              <h6>BUILT BY DEEPAK &lt;3</h6>
+              <h6>Sameer &lt;3</h6>
             </div>
             <div className="flex gap-2 py-2 ">
               {/* {SOCIAL_ICONS.map((Icon, i) => (
