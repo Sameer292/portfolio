@@ -69,7 +69,7 @@ export default function SlideOverPanel({
               return { x, y, rotate, scale: 0.35, opacity: 0 };
             })()}
             transition={{
-              default: { type: "spring", bounce: 0.45, duration: 0.7 },
+              default: { type: "spring", bounce: 0.2, duration: 0.3 },
               opacity: { duration: 0.2 },
             }}
           >

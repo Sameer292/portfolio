@@ -63,12 +63,12 @@ export default function CursorFX({ color }: CursorFXProps) {
       ref={cursorRef}
       style={{ left: -100, top: -100 }}
       className={[
-        "pointer-events-none fixed z-[9999] flex -translate-x-1/2 -translate-y-1/2 items-center justify-center hidden sm:block",
+        "pointer-events-none fixed z-9999 flex -translate-x-1/2 -translate-y-1/2 items-center justify-center hidden sm:block",
         isChevron
           ? "h-6 w-6 rounded-full border border-black/70 bg-transparent dark:border-white/70"
           : isLabel
             ? " "
-            : `aspect-square w-3 rounded-full shadow-2xl ${color ? color : "bg-[#1a1a1a] border border-[#f5f5f5]/60 dark:border-[#1a1a1a]/60 dark:bg-[#f5f5f5]"}`,
+            : `aspect-square w-3 rounded-full shadow-2xl ${color ? color : "bg-green-500 border border-[#f5f5f5]/60 dark:border-[#1a1a1a]/60 dark:bg-[#f5f5f5]"}`,
       ].join(" ")}
     >
       {isChevron && (
@@ -79,7 +79,7 @@ export default function CursorFX({ color }: CursorFXProps) {
         />
       )}
       {isLabel && (
-        <span className="whitespace-nowrap py-0.5 px-2 border border border-[#161616]/40 dark:border-[#f5f5f5]/40 bg-[#f5f5f5] dark:bg-[#161616] text-[10px] font-light uppercase tracking-wide text-[#161616] dark:text-[#f5f5f5] rounded-xl transition-all duration-200 ease-out">
+        <span className="whitespace-nowrap py-0.5 px-2 border border-[#161616]/40 dark:border-[#f5f5f5]/40 bg-[#f5f5f5] dark:bg-[#161616] text-[10px] font-light uppercase tracking-wide text-[#161616] dark:text-[#f5f5f5] rounded-xl transition-all duration-200 ease-out">
           {hoverValue}
         </span>
       )}

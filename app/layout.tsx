@@ -38,7 +38,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
   name: "Sameer Paudel",
-  alternateName: "triordeep",
+  alternateName: "iamsameer",
   url: "https://sameerp.com.np",
   sameAs: [
     "https://x.com/itsstrange_sam",

@@ -5,20 +5,13 @@ import { useId, useLayoutEffect, useRef, useState } from "react";
 import SlideOverPanel from "../components/SlideOverPanel";
 import PanelContent from "../components/PanelContent";
 import About from "./About";
-import RoughBorderBox from "../components/RoughBorderBox";
 import LightModeToggle from "../components/LightModeToggle";
-import Twitterx from "./icons/Twitterx";
-import Download from "./icons/Download";
 import Figma from "./icons/Figma";
 import Postman from "./icons/Postman";
 import Terminal from "./icons/Terminal";
 import Linux from "./icons/Linux";
 import Godot from "./icons/Godot";
 import Github from "./icons/Github";
-import Linkedin from "./icons/Linkedin";
-import Itch from "./icons/Itch";
-import SocialGithub from "./icons/Github";
-import Medium from "./icons/Medium";
 import Arrows1 from "./icons/Arrows1";
 import Arrows2 from "./icons/Arrows2";
 import Arrows3 from "./icons/Arrows3";
@@ -30,7 +23,7 @@ import VsCode from "./icons/VsCode";
 import Socials from "../components/Socials";
 
 const RING_TEXT =
-  "figma + next.js + typescript + express + AWS + postgress + motion + prisma + docker + typescript + linux + css +  godot + python + ";
+  "figma + next.js + typescript + express + drizzle + elysia + bun + postgress + docker + typescript + fastapi + linux + css + python + rust +";
 
 const PHOTOS = [
   {
